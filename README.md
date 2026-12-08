@@ -28,12 +28,6 @@ An AI consultation guide and booking assistant for a med spa, designed, tested
 and shipped in 72 hours for **Agent Games: Main Street Edition** (Agentplace).
 @Agentplace.io on linkendln.
 
-> Unofficial project built from the public website of Aloha Aesthetics
-> (Austin, TX). Not affiliated with the business.
-
-**Live agent:** https://0mj5ac82vuai.run.agentplace.io/ (live until Jan 6, 2027)
-**Demo video:** https://lnkd.in/p/e9Uydu2p 
-
 ## What it does
 - Guides visitors to the right treatment one question at a time, with a live
   "Your plan" panel and a 4-step progress bar
