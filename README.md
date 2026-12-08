@@ -13,7 +13,7 @@
 
 **Safety-first · Never guesses · Books on a live calendar**
 
-[Live agent](https://0mj5ac82vuai.run.agentplace.io) · [Demo video](PASTE_YOUR_LINKEDIN_LINK_HERE) · [Architecture](docs/architecture.md) · [QA plan](qa/qa-test-plan.md)
+[Live agent](https://0mj5ac82vuai.run.agentplace.io/) · [Demo video](PASTE_YOUR_LINKEDIN_LINK_HERE) · [Architecture](docs/architecture.md) · [QA plan](qa/qa-test-plan.md)
 
 *Built in 72 hours for Agent Games: Main Street Edition (Agentplace)*
 
