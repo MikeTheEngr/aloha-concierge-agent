@@ -2,6 +2,7 @@
 
 An AI consultation guide and booking assistant for a med spa, designed, tested
 and shipped in 72 hours for **Agent Games: Main Street Edition** (Agentplace).
+@Agentplace.io on linkendln.
 
 > Unofficial project built from the public website of Aloha Aesthetics
 > (Austin, TX). Not affiliated with the business.
