@@ -1,4 +1,28 @@
-# Aloha Concierge
+<div align="center">
+
+```
+ █████╗ ██╗      ██████╗ ██╗  ██╗ █████╗      ██████╗ ██████╗ ███╗   ██╗ ██████╗██╗███████╗██████╗  ██████╗ ███████╗
+██╔══██╗██║     ██╔═══██╗██║  ██║██╔══██╗    ██╔════╝██╔═══██╗████╗  ██║██╔════╝██║██╔════╝██╔══██╗██╔════╝ ██╔════╝
+███████║██║     ██║   ██║███████║███████║    ██║     ██║   ██║██╔██╗ ██║██║     ██║█████╗  ██████╔╝██║  ███╗█████╗  
+██╔══██║██║     ██║   ██║██╔══██║██╔══██║    ██║     ██║   ██║██║╚██╗██║██║     ██║██╔══╝  ██╔══██╗██║   ██║██╔══╝  
+██║  ██║███████╗╚██████╔╝██║  ██║██║  ██║    ╚██████╗╚██████╔╝██║ ╚████║╚██████╗██║███████╗██║  ██║╚██████╔╝███████╗
+╚═╝  ╚═╝╚══════╝ ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝     ╚═════╝ ╚═════╝ ╚═╝  ╚═══╝ ╚═════╝╚═╝╚══════╝╚═╝  ╚═╝ ╚═════╝ ╚══════╝
+```
+
+### AI Consultation Guide & Booking Assistant for Med Spas
+
+**Safety-first · Never guesses · Books on a live calendar**
+
+[Live agent](https://0mj5ac82vuai.run.agentplace.io) · [Demo video](PASTE_YOUR_LINKEDIN_LINK_HERE) · [Architecture](docs/architecture.md) · [QA plan](qa/qa-test-plan.md)
+
+*Built in 72 hours for Agent Games: Main Street Edition (Agentplace)*
+
+</div>
+
+---
+
+> Unofficial project built from the public website of Aloha Aesthetics
+> (Austin, TX). Not affiliated with the business.
 
 An AI consultation guide and booking assistant for a med spa, designed, tested
 and shipped in 72 hours for **Agent Games: Main Street Edition** (Agentplace).
